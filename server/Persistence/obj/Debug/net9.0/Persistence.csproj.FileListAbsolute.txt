@@ -1,0 +1,17 @@
+E:\ToDoApp\server\Persistence\bin\Debug\net9.0\Persistence.deps.json
+E:\ToDoApp\server\Persistence\bin\Debug\net9.0\Persistence.runtimeconfig.json
+E:\ToDoApp\server\Persistence\bin\Debug\net9.0\Persistence.dll
+E:\ToDoApp\server\Persistence\bin\Debug\net9.0\Persistence.pdb
+E:\ToDoApp\server\Persistence\bin\Debug\net9.0\Domain.dll
+E:\ToDoApp\server\Persistence\bin\Debug\net9.0\Domain.pdb
+E:\ToDoApp\server\Persistence\obj\Debug\net9.0\Persistence.csproj.AssemblyReference.cache
+E:\ToDoApp\server\Persistence\obj\Debug\net9.0\Persistence.GeneratedMSBuildEditorConfig.editorconfig
+E:\ToDoApp\server\Persistence\obj\Debug\net9.0\Persistence.AssemblyInfoInputs.cache
+E:\ToDoApp\server\Persistence\obj\Debug\net9.0\Persistence.AssemblyInfo.cs
+E:\ToDoApp\server\Persistence\obj\Debug\net9.0\Persistence.csproj.CoreCompileInputs.cache
+E:\ToDoApp\server\Persistence\obj\Debug\net9.0\Persiste.61C28332.Up2Date
+E:\ToDoApp\server\Persistence\obj\Debug\net9.0\Persistence.dll
+E:\ToDoApp\server\Persistence\obj\Debug\net9.0\refint\Persistence.dll
+E:\ToDoApp\server\Persistence\obj\Debug\net9.0\Persistence.pdb
+E:\ToDoApp\server\Persistence\obj\Debug\net9.0\Persistence.genruntimeconfig.cache
+E:\ToDoApp\server\Persistence\obj\Debug\net9.0\ref\Persistence.dll
